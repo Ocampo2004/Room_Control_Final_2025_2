@@ -32,7 +32,7 @@ Utilizaremos un analizador lógico para medir tiempos con precisión de microseg
 * Multímetro
 
 ### Software
-* Proyecto Room Control Final 2025_1 (código base existente)
+* Proyecto Room Control Final 2025_2 (código base existente)
 * Python 3.x con librerías `pyserial` y `socket`
 * Software de análisis lógico
 
@@ -43,7 +43,7 @@ Utilizaremos un analizador lógico para medir tiempos con precisión de microseg
 En esta primera parte, mediremos cuánto tiempo toma enviar un *frame* completo (actualizar toda la pantalla) al display OLED usando el código ya existente del proyecto.
 
 1.  **Preparación del Proyecto:**
-    * Utiliza el proyecto Room Control Final 2025_1 que ya tiene configurado el driver SSD1306.
+    * Utiliza el proyecto Room Control Final 2025_2 que ya tiene configurado el driver SSD1306.
     * **No necesitas crear código nuevo** - el demo del display ya está implementado y funcional.
 
 2.  **Conexiones:**
@@ -160,3 +160,4 @@ Finalmente, mediremos el consumo de energía del sistema en diferentes modos de 
 2.  El reporte se puede realizar en grupos de máximo 2 personas.
 3.  La entrega está condicionada a demostrar un avance significativo durante la sesión de laboratorio.
 4.  Puedes usar el formato de archivo que prefieras (PDF, Markdown, etc.).
+
