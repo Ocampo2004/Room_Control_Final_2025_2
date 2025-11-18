@@ -110,10 +110,10 @@ Para analizar el impacto de la optimización en la latencia de procesamiento:
 
 ### Tabla de Resultados
 
-| Protocolo | Latencia Promedio (ms) | Desviación Estándar (ms) | Min (ms) | Max (ms) | Observaciones |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| USB (ST-Link) | | | | | |
-| WiFi (ESP01) | | | | | |
+| Protocolo | Latencia Promedio (ms) | Min (ms) | Max (ms) | Observaciones |
+| :--- | :--- | :--- | :--- | :--- |
+| USB (ST-Link) | | | | |
+| WiFi (ESP01) | | | | |
 
 | Nivel de Optimización | USB Latencia (ms) | WiFi Latencia (ms) | Diferencia (%) |
 | :--- | :--- | :--- | :--- |
