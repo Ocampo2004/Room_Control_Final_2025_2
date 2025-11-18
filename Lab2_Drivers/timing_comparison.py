@@ -21,6 +21,7 @@ import socket
 import threading
 import time
 import sys
+from datetime import datetime
 
 # Configuration - Modify these values according to your setup
 USB_PORT = "COM3"          # Change to your ST-Link COM port
@@ -39,7 +40,8 @@ def usb_thread():
             data = ser.readline()
             if data:
                 timestamp = time.time()
-                print(f"[USB] {timestamp:.6f}: {data.decode().strip()}")
+                readable_time = datetime.fromtimestamp(timestamp).strftime('%Y-%m-%d %H:%M:%S.%f')[:-3]
+                print(f"[USB] {readable_time} ({timestamp:.6f}): {data.decode().strip()}")
             
     except serial.SerialException as e:
         print(f"[USB] Error: {e}")
@@ -61,7 +63,8 @@ def wifi_thread():
                 data = sock.recv(1024)
                 if data:
                     timestamp = time.time()
-                    print(f"[WiFi] {timestamp:.6f}: {data.decode().strip()}")
+                    readable_time = datetime.fromtimestamp(timestamp).strftime('%Y-%m-%d %H:%M:%S.%f')[:-3]
+                    print(f"[WiFi] {readable_time} ({timestamp:.6f}): {data.decode().strip()}")
                 else:
                     break
                     
